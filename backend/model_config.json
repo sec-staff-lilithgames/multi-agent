@@ -1,0 +1,37 @@
+{
+  "model_platform": "ollama",
+  "model_type": "qwen2.5:7b-instruct-q4_K_M",
+  "model_config": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "stream": false
+  },
+  "client": {
+    "base_url": "http://localhost:11434/v1",
+    "timeout": 180,
+    "max_retries": 3
+  },
+  "backend_kwargs": {},
+  "metadata": {
+    "description": "Local Qwen 2.5 7B instruct quantized via Ollama.",
+    "default_provider": "ollama",
+    "updated_at": "2025-02-22"
+  },
+  "alternatives": [
+    {
+      "model_type": "qwen2.5-coder:14b-instruct-q4_K_M",
+      "size": "9.0 GB",
+      "description": "Qwen2.5 Coder 14B instruct quantized variant (Ollama)."
+    },
+    {
+      "model_type": "llama3.1:8b-instruct-q4_K_M",
+      "size": "4.9 GB",
+      "description": "LLaMA 3.1 8B instruct quantized variant (Ollama)."
+    },
+    {
+      "model_type": "qwen:latest",
+      "size": "2.3 GB",
+      "description": "Primary Qwen release available via Ollama 'latest' tag."
+    }
+  ]
+}
